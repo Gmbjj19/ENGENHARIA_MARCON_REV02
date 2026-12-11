@@ -1,0 +1,58 @@
+================================================================================
+LANGUAGE: English (United States) — en-US
+================================================================================
+
+App Name:
+Marcon Medições
+
+Short Description:
+Construction measurements, contract reports, teams, and shoring management.
+
+Full Description:
+Marcon Medições is the corporate application designed for the professional management of construction site measurements, contract progress reports, quantity takeoffs, teams, materials, and shoring in the field.
+
+Built for engineers, site supervisors, project administrators, and technical teams at Marcon Engenharia and authorized partner companies, the app centralizes the entire operational workflow from the job site to financial closing with traceability and security.
+
+Key features:
+
+• Field measurements: record and track construction measurements with full history, photo evidence, and optional GPS location capture.
+• Progress reports and contracts: manage contract measurement reports, report comparisons, and work progress tracking.
+• Quantities and imports: control project quantity takeoffs with spreadsheet imports and structured item organization.
+• Teams, tasks, and closings: manage professionals, crews, and staff, track tasks, rate tables, and period closings.
+• Shoring and materials control: track shoring parts, assemblies, job site movements, reconciliations, material inspections, returns, and material maps.
+• Signatures and reports: digital verification signatures, secure link sharing, and PDF/Excel report exports.
+• Field-ready operation: supports on-site work with later synchronization whenever internet connectivity is unstable.
+• Governance and security: company- and role-based access control, secure storage, and an immutable audit trail.
+
+Corporate access:
+This application is intended exclusively for professional use by Marcon Engenharia personnel and authorized companies. To create an account, you must provide the company tax ID (CNPJ) and access code supplied by the organization responsible for the project.
+
+
+================================================================================
+LANGUAGE: Español (Latinoamérica) — es-419
+================================================================================
+
+App Name:
+Marcon Medições
+
+Short Description:
+Gestión de mediciones de obra, boletines, equipos y apuntalamiento.
+
+Full Description:
+Marcon Medições es la aplicación corporativa diseñada para la gestión profesional de mediciones de obra, boletines contractuales, cómputos de cantidades, equipos, materiales y apuntalamiento en campo.
+
+Pensada para ingenieros, encargados, administradores de obra y equipos técnicos de Marcon Engenharia y empresas autorizadas, la aplicación centraliza todo el flujo operativo desde la obra hasta el cierre financiero con trazabilidad y seguridad.
+
+Funciones principales:
+
+• Mediciones en campo: registro y seguimiento de mediciones de obra, historial completo, fotografías de evidencia y captura opcional de ubicación GPS.
+• Boletines y contratos: gestión de boletines contractuales, comparativos entre boletines y control de avances.
+• Cantidades e importaciones: control de cómputos por obra con importación de planillas y organización de ítems.
+• Equipos, tareas y cierres: registro de profesionales, cuadrillas y personal, seguimiento de tareas, tabla de valores y cierres.
+• Control de apuntalamiento y materiales: gestión de piezas, conjuntos, movimientos por obra, conciliaciones, verificaciones, devoluciones y mapa de materiales.
+• Firmas e informes: firma digital de conformidad, compartición segura mediante enlace y exportación de informes en PDF y Excel.
+• Operación en campo: soporte para trabajar en obra con sincronización posterior cuando haya inestabilidad en la conexión a internet.
+• Gobernanza y seguridad: control de acceso por empresa y perfil, almacenamiento seguro y registro de auditoría.
+
+Acceso corporativo:
+Esta aplicación está destinada exclusivamente al uso profesional por colaboradores de Marcon Engenharia y empresas autorizadas. Para crear una cuenta, es necesario ingresar el CNPJ y el código de acceso proporcionado por la empresa responsable de la obra.
